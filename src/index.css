@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy-deep: #06244C;
+  --color-navy-brand: #073A78;
+  --color-lime-brand: #8DBB26;
+  --color-lime-hover: #7AA61D;
+  --color-forest-brand: #3F6609;
+  --color-lime-highlight: #B7DB62;
+  --color-tint-blue: #EEF3FA;
+  --color-tint-lime: #F1F7E4;
+  --color-ink-muted: #4E5D75;
+  --color-ink-dark-muted: #C9D8EF;
+  --color-border-soft: #D9E2EF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #06244C;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  a, button, [role="button"], select, summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #073A78;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.kk-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kk-card-hover {
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 260ms ease;
+}
+
+.kk-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -14px rgba(6, 36, 76, 0.14);
+}
