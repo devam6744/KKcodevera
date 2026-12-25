@@ -54,7 +54,7 @@ export function IndustriesPage() {
                 to={`/work?industry=${encodeURIComponent(industry.title)}`}
                 className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#073A78] hover:text-[#3F6609] pt-2 border-t border-[#D9E2EF]/60"
               >
-                <span>See related work</span>
+                <span>See {industry.title.toLowerCase()} projects</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>

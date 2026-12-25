@@ -157,7 +157,7 @@ export const SEED_DATABASE: AppDatabase = {
       id: 'ind-edu',
       title: 'Education',
       slug: 'education',
-      description: 'Fees, attendance and parent updates.',
+      description: 'Custom software for schools, academies, and learning platforms.',
       highlights: ['Batch & fee management', 'Parent notification portals', 'Exam & attendance tracking'],
       icon: 'GraduationCap',
       order: 1,
@@ -205,7 +205,7 @@ export const SEED_DATABASE: AppDatabase = {
     },
     {
       id: 'ind-startups',
-      title: 'Startups',
+      title: 'Early-stage ventures',
       slug: 'startups',
       description: 'A first version you can test.',
       highlights: ['Rapid clickable prototypes', 'MVP web & mobile builds', 'Analytics ready from day one'],

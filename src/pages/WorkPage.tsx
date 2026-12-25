@@ -36,12 +36,13 @@ export function WorkPage() {
     <PageTransition>
       <PageBanner
         title="Our work"
-        subtitle="Real systems built with clear problem, solution, and measurable results."
+        subtitle="Real systems built around clear problems, practical solutions, and measurable results."
+        subtleMark
       />
 
       <ScrollRevealSection className="w-full px-5 sm:px-8 lg:px-12 xl:px-[120px] py-14 md:py-20 bg-white">
         <div className="kk-container space-y-8">
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#D9E2EF]">
+          <div className="flex flex-col gap-4 pb-6 border-b border-[#D9E2EF]">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-[13px] font-medium text-[#4E5D75] mr-1">Industry:</span>
               {industries.map((ind) => (
@@ -60,22 +61,22 @@ export function WorkPage() {
               ))}
             </div>
 
-            <div className="flex items-center gap-2">
-              <label htmlFor="work-service-filter" className="text-[13px] font-medium text-[#4E5D75]">
-                Service:
-              </label>
-              <select
-                id="work-service-filter"
-                value={selectedService}
-                onChange={(e) => setSelectedService(e.target.value)}
-                className="px-3.5 py-2 rounded-[12px] border border-[#D9E2EF] text-[14px] text-[#06244C] bg-white"
-              >
-                {services.map((srv) => (
-                  <option key={srv} value={srv}>
-                    {srv}
-                  </option>
-                ))}
-              </select>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[13px] font-medium text-[#4E5D75] mr-1">Service:</span>
+              {services.map((srv) => (
+                <button
+                  key={srv}
+                  type="button"
+                  onClick={() => setSelectedService(srv)}
+                  className={`px-3.5 py-1.5 rounded-full text-[13px] font-medium transition-colors ${
+                    selectedService === srv
+                      ? 'bg-[#06244C] text-white'
+                      : 'bg-[#EEF3FA] text-[#073A78] hover:bg-[#D9E2EF]'
+                  }`}
+                >
+                  {srv}
+                </button>
+              ))}
             </div>
           </div>
 
