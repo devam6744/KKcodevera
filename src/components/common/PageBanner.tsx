@@ -5,9 +5,10 @@ interface PageBannerProps {
   title: string;
   subtitle: string;
   eyebrow?: string;
+  showMark?: boolean;
 }
 
-export function PageBanner({ title, subtitle, eyebrow }: PageBannerProps) {
+export function PageBanner({ title, subtitle, eyebrow, showMark = true }: PageBannerProps) {
   return (
     <section className="w-full bg-gradient-to-r from-[#EEF3FA] to-[#F1F7E4] px-5 sm:px-8 lg:px-12 xl:px-[120px] py-12 md:py-14 overflow-hidden">
       <div className="kk-container flex items-center justify-between gap-8">
@@ -30,14 +31,16 @@ export function PageBanner({ title, subtitle, eyebrow }: PageBannerProps) {
           </p>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, scale: 0.92 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden sm:block shrink-0"
-        >
-          <KKMark className="w-[116px] h-[106px] md:w-[150px] md:h-[138px]" />
-        </motion.div>
+        {showMark && (
+          <motion.div
+            initial={{ opacity: 0, scale: 0.92 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.48, ease: [0.22, 1, 0.36, 1] }}
+            className="hidden sm:block shrink-0"
+          >
+            <KKMark className="w-[116px] h-[106px] md:w-[150px] md:h-[138px]" />
+          </motion.div>
+        )}
       </div>
     </section>
   );

@@ -18,7 +18,11 @@ export function ServicesPage() {
 
   return (
     <PageTransition>
-      <PageBanner title="Services" subtitle="Everything from the first idea to support." />
+      <PageBanner
+        title="Services"
+        subtitle="End-to-end digital solutions, from initial concept to ongoing maintenance."
+        showMark={false}
+      />
 
       <ScrollRevealSection
         staggerSelector=".srv-card"
@@ -54,7 +58,10 @@ export function ServicesPage() {
               </div>
 
               <span className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#073A78] pt-2 border-t border-[#D9E2EF]/60">
-                <span>View benefits &amp; FAQ</span>
+                <span>
+                  Explore{' '}
+                  {service.title === 'UI/UX design' ? 'UI/UX design' : service.title.toLowerCase()}
+                </span>
                 <ArrowRight
                   className="w-4 h-4 transition-transform group-hover:translate-x-1"
                   aria-hidden="true"

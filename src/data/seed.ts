@@ -36,7 +36,7 @@ export const SEED_DATABASE: AppDatabase = {
       title: 'Mobile apps',
       slug: 'mobile-apps',
       summary: 'Android and iOS apps your customers can use easily.',
-      bullets: ['Android', 'iOS', 'Admin panel'],
+      bullets: ['Android', 'iOS', 'App management panels'],
       details:
         'Cross-platform and native-feel mobile apps connected to a unified backend and custom staff dashboard so orders, bookings, and notifications stay in sync.',
       benefits: [
