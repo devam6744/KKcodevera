@@ -34,7 +34,7 @@ describe('Navbar', () => {
       </MemoryRouter>,
     );
 
-    await user.click(screen.getByRole('button', { name: 'Open full navigation menu' }));
+    await user.click(screen.getByRole('button', { name: 'Open menu' }));
     expect(screen.getByRole('dialog', { name: 'Site menu' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Staff Admin Panel' })).toBeInTheDocument();
 

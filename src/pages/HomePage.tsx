@@ -62,7 +62,7 @@ export function HomePage() {
             </h1>
 
             <p className="font-sans text-[18px] sm:text-[20px] leading-[1.5] text-[#4E5D75] max-w-[540px]">
-              Websites, apps and business software, planned with you in plain words.
+              Websites, apps, and business software, built collaboratively without confusing jargon.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-1">
@@ -161,7 +161,7 @@ export function HomePage() {
                   />
                 </div>
                 <p className="font-sans text-[16px] leading-[1.5] text-[#4E5D75]">
-                  Android and iOS apps your customers can use easily.
+                  Intuitive Android and iOS apps crafted for a seamless user experience.
                 </p>
               </Link>
 
@@ -199,12 +199,12 @@ export function HomePage() {
               },
               {
                 title: 'Support after launch',
-                desc: 'We stay to fix and improve.',
+                desc: 'Ongoing maintenance, fixes, and improvements after launch.',
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="bento-reveal kk-card-hover bg-white border border-[#D9E2EF] rounded-[20px] p-8 flex flex-col gap-3"
+                className="bento-reveal bg-[#EEF3FA]/45 rounded-[20px] p-8 flex flex-col gap-3"
               >
                 <div className="w-10 h-1.5 rounded-[3px] bg-[#8DBB26]" />
                 <h3 className="font-heading font-bold text-[20px] leading-[1.5] text-[#073A78]">
@@ -314,8 +314,8 @@ export function HomePage() {
             </div>
           </div>
 
-          <div className="trust-reveal bg-gradient-to-r from-[#EEF3FA] to-[#F1F7E4] border border-[#D9E2EF] rounded-[20px] p-8 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-3">
+          <div className="trust-reveal bg-gradient-to-r from-[#EEF3FA] to-[#F1F7E4] border border-[#D9E2EF] rounded-[20px] p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div className="space-y-3">
               <div className="flex items-center gap-3">
                 <img
                   src="/images/kk-logo-full.jpg"
@@ -327,46 +327,33 @@ export function HomePage() {
                 </h2>
               </div>
               <p className="font-sans text-[16px] text-[#4E5D75] max-w-[560px]">
-                Request a free plain-language estimate, or subscribe for occasional product notes
-                and launch checklists.
+                Request a free plain-language quote, or subscribe for occasional product notes and
+                launch checklists.
               </p>
-              <div className="pt-2">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center justify-center bg-[#8DBB26] hover:bg-[#7AA61D] text-[#06244C] font-medium text-[16px] px-7 py-3 rounded-[12px] transition-colors"
-                >
-                  Get a free quote
-                </Link>
-              </div>
             </div>
 
-            <form
-              onSubmit={handleNewsletter}
-              className="lg:col-span-5 bg-white border border-[#D9E2EF] rounded-[16px] p-5 space-y-3"
-              noValidate
-            >
+            <div className="shrink-0">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center bg-[#8DBB26] hover:bg-[#7AA61D] text-[#06244C] font-medium text-[16px] px-7 py-3 rounded-[12px] transition-colors"
+              >
+                Get a free quote
+              </Link>
+            </div>
+          </div>
+
+          <form
+            onSubmit={handleNewsletter}
+            className="trust-reveal bg-white border border-[#D9E2EF] rounded-[20px] p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+            noValidate
+          >
+            <div className="space-y-1.5">
               <label
                 htmlFor="home-newsletter"
-                className="block font-heading font-bold text-[15px] text-[#073A78]"
+                className="block font-heading font-bold text-[18px] text-[#073A78]"
               >
                 Newsletter updates
               </label>
-              <div className="flex flex-col sm:flex-row gap-2.5">
-                <input
-                  id="home-newsletter"
-                  type="email"
-                  value={newsletterEmail}
-                  onChange={(e) => setNewsletterEmail(e.target.value)}
-                  placeholder="name@company.com"
-                  className="flex-1 px-4 py-2.5 rounded-[12px] border border-[#D9E2EF] text-[15px] text-[#06244C] placeholder:text-[#4E5D75]/70"
-                />
-                <button
-                  type="submit"
-                  className="bg-[#06244C] hover:bg-[#073A78] text-white font-medium text-[14px] px-5 py-2.5 rounded-[12px] transition-colors shrink-0"
-                >
-                  Subscribe
-                </button>
-              </div>
               <label className="flex items-start gap-2 text-[13px] text-[#4E5D75] cursor-pointer">
                 <input
                   type="checkbox"
@@ -388,8 +375,25 @@ export function HomePage() {
                   <span>{newsletterMsg.text}</span>
                 </p>
               )}
-            </form>
-          </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto lg:min-w-[380px]">
+              <input
+                id="home-newsletter"
+                type="email"
+                value={newsletterEmail}
+                onChange={(e) => setNewsletterEmail(e.target.value)}
+                placeholder="name@company.com"
+                className="flex-1 px-4 py-2.5 rounded-[12px] border border-[#D9E2EF] text-[15px] text-[#06244C] placeholder:text-[#4E5D75]/70"
+              />
+              <button
+                type="submit"
+                className="bg-[#06244C] hover:bg-[#073A78] text-white font-medium text-[14px] px-5 py-2.5 rounded-[12px] transition-colors shrink-0"
+              >
+                Get updates
+              </button>
+            </div>
+          </form>
         </div>
       </ScrollRevealSection>
     </div>

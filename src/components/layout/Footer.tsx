@@ -40,10 +40,6 @@ export function Footer() {
           <Link to="/terms" className="hover:text-white transition-colors">
             Terms
           </Link>
-          <span aria-hidden="true">·</span>
-          <Link to="/admin" className="hover:text-[#B7DB62] transition-colors">
-            Admin
-          </Link>
         </div>
       </div>
     </footer>

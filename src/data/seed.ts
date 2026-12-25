@@ -264,7 +264,7 @@ export const SEED_DATABASE: AppDatabase = {
       title: 'AI trip planner',
       slug: 'ai-trip-planner',
       clientName: 'WanderGrid Travels',
-      industry: 'Startups',
+      industry: 'Travel',
       services: ['Web development', 'Mobile apps', 'UI/UX design'],
       summary: 'Day-by-day itinerary builder with smart budget and route planning.',
       problem:

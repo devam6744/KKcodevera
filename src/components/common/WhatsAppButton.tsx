@@ -14,7 +14,7 @@ export function WhatsAppButton() {
       target="_blank"
       rel="noreferrer noopener"
       aria-label="Chat on WhatsApp"
-      className="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 bg-[#06244C] hover:bg-[#073A78] text-white px-4 py-3 rounded-full shadow-[0_14px_28px_-8px_rgba(6,36,76,0.38)] border border-[#8DBB26]/50 transition-all duration-200 hover:-translate-y-0.5"
+      className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 bg-[#06244C] hover:bg-[#073A78] text-white px-4 py-3 rounded-full shadow-[0_14px_28px_-8px_rgba(6,36,76,0.38)] border border-[#8DBB26]/50 transition-all duration-200 hover:-translate-y-0.5"
     >
       <span className="w-7 h-7 rounded-full bg-[#8DBB26] text-[#06244C] inline-flex items-center justify-center">
         <MessageCircle className="w-4 h-4" aria-hidden="true" />

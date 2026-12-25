@@ -84,16 +84,6 @@ export function Navbar({ onOpenSearch }: { onOpenSearch: () => void }) {
                 Get a quote
               </Link>
             )}
-
-            <button
-              type="button"
-              onClick={() => setDrawerOpen(true)}
-              aria-label="Open full navigation menu"
-              className="ml-1 inline-flex items-center gap-2 px-3 py-[10px] rounded-[12px] border border-[#D9E2EF] text-[#06244C] hover:bg-[#EEF3FA] text-[14px] font-medium transition-colors"
-            >
-              <Menu className="w-4 h-4" aria-hidden="true" />
-              <span>Menu</span>
-            </button>
           </nav>
 
           <div className="flex lg:hidden items-center gap-2">
